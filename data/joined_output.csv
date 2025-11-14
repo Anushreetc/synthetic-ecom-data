@@ -1,0 +1,21 @@
+customer_id,customer_name,product_id,product_name,order_id,order_date,quantity,price,total_amount
+15,Jacqueline Williams,3,Necessary Max,99,2025-11-13,1,97.37,97.37
+15,Jacqueline Williams,6,Participant Pro,99,2025-11-13,5,371.48,1857.4
+15,Jacqueline Williams,18,Police Max,99,2025-11-13,5,68.79,343.95000000000005
+16,Tina Rivas,18,Police Max,30,2025-11-12,3,68.79,206.37
+24,Scott Hodge,5,Have Mini,79,2025-11-11,4,295.26,1181.04
+24,Scott Hodge,8,Detail Pro,79,2025-11-11,3,155.57,466.71
+24,Scott Hodge,14,It Plus,79,2025-11-11,1,350.51,350.51
+24,Scott Hodge,14,It Plus,79,2025-11-11,4,350.51,1402.04
+48,David Luna,15,Commercial Max,60,2025-11-07,2,29.98,59.96
+48,David Luna,15,Commercial Max,60,2025-11-07,3,29.98,89.94
+1,Robert Hill,7,Glass Mini,6,2025-10-30,3,384.24,1152.72
+1,Robert Hill,20,Where Mini,6,2025-10-30,1,56.89,56.89
+23,Christopher Butler,2,Morning Plus,53,2025-10-23,3,288.21,864.6299999999999
+29,Robert Frederick,4,Wind Max,34,2025-10-15,1,212.07,212.07
+43,Lee Brown,11,Significant Plus,12,2025-10-07,4,332.21,1328.84
+43,Lee Brown,19,End Max,12,2025-10-07,4,212.94,851.76
+39,Calvin Snyder,3,Necessary Max,88,2025-10-01,3,97.37,292.11
+25,Sandra Moore,13,Popular Plus,21,2025-09-05,3,144.33,432.99
+25,Sandra Moore,18,Police Max,21,2025-09-05,2,68.79,137.58
+20,Darren Wilson,1,Prevent Mini,47,2025-09-03,5,52.03,260.15
